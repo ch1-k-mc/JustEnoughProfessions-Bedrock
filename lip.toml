@@ -1,0 +1,23 @@
+format = 4
+id = "github.com/ch1-k-mc/JustEnoughProfessions-Bedrock"
+version = "0.1.0"
+
+[info]
+name = "Just Enough Professions for Bedrock"
+description = "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mod Just Enough Professions: shows the job site block of each villager profession. Requires Just Enough Items for Bedrock."
+tags = ["platform:levilamina", "type:mod", "client", "utility", "recipes", "villagers"]
+logo = "https://raw.githubusercontent.com/ch1-k-mc/JustEnoughProfessions-Bedrock/main/docs/images/icon.png"
+
+# Client only. LeviLamina 26.60 has no "client" variant: the entry is picked by side.
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = "26.60.*"
+"github.com/ch1-k-mc/JustEnoughItems-Bedrock" = ">=0.1.0"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/JustEnoughProfessions-client-windows-x64.zip"]
+place = [{ src = "JustEnoughProfessions/", dest = "mods/JustEnoughProfessions/" }]
